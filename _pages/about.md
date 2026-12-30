@@ -8,16 +8,26 @@ redirect_from:
   - /about.html
 ---
 
-Welcome! 
 
-I am a Clinical Assistant Professor of Economics at the [University at Buffalo, State University of New York](https://www.buffalo.edu). I am also a research fellow at the [Global Labor Organization (GLO)](https://glabor.org). I received my Ph.D. in Economics from the [University of California, Riverside](https://www.ucr.edu). 
+
+
+Welcome!
+
+I am an Assistant Professor in the Department of Economics at the [Indian Institute of Technology Bombay (IIT Bombay)](https://www.iitb.ac.in) and a Research Fellow at the [Global Labor Organization (GLO)](https://glabor.org). Previously, I was a Clinical Assistant Professor of Economics at the [University at Buffalo, State University of New York](https://www.buffalo.edu) (2023–2026). I received my Ph.D. in Economics from the [University of California, Riverside](https://www.ucr.edu).   
 
 I am an applied microeconomist with primary research interests in development economics, labor economics, and health economics. My research focuses on how policies and institutions shape human capital across generations, with a focus on education, health, and labor markets. 
 
-Contact: opinderk[at]buffalo[dot]edu
-
+Contact: opinderk[at]iitb[dot]ac[dot]in
+Office: +91-022-2576-7356 
 [Curriculum vitae](/files/CV_Kaur_website.pdf) 
 
+
+
+<!--I am a Clinical Assistant Professor of Economics at the [University at Buffalo, State University of New York](https://www.buffalo.edu). I am also a research fellow at the [Global Labor Organization (GLO)](https://glabor.org). I received my Ph.D. in Economics from the [University of California, Riverside](https://www.ucr.edu). -->
+
+<!--I am an applied microeconomist with primary research interests in development economics, labor economics, and health economics. My research focuses on how policies and institutions shape human capital across generations, with a focus on education, health, and labor markets. -->
+
+<!--Contact: opinderk[at]buffalo[dot]edu-->
 
 <!--I also study the economic impacts of climate shocks, institutions, and public health challenges.-->
 
