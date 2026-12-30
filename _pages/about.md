@@ -18,7 +18,9 @@ I am an Assistant Professor in the Department of Economics at the [Indian Instit
 I am an applied microeconomist with primary research interests in development economics, labor economics, and health economics. My research focuses on how policies and institutions shape human capital across generations, with a focus on education, health, and labor markets. 
 
 Contact: opinderk[at]iitb[dot]ac[dot]in
+
 Office: +91-022-2576-7356 
+
 [Curriculum vitae](/files/CV_Kaur_website.pdf) 
 
 
