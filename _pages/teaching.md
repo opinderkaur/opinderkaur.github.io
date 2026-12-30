@@ -9,6 +9,7 @@ author_profile: true
 
 
 ##  Instructor
+  * Principles of Economics (IIT Bombay)
   * Introduction to Microeconomics (University at Buffalo)
   * Introduction to Macroeconomics (University at Buffalo)
   * Economic Statistics and Data Analysis (University at Buffalo)
